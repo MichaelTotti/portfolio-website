@@ -1,4 +1,4 @@
-export default function SearchBar({ query, onQueryChange, projectCount }) {
+export default function SearchBar({ query, onQueryChange }) {
   return (
     <div className="project-toolbar">
       <label className="search-field">
@@ -10,7 +10,7 @@ export default function SearchBar({ query, onQueryChange, projectCount }) {
           type="search"
           value={query}
           onChange={(event) => onQueryChange(event.target.value)}
-          placeholder="Search the index"
+          placeholder="Search projects"
           aria-label="Search projects"
         />
         {query && (
@@ -24,9 +24,6 @@ export default function SearchBar({ query, onQueryChange, projectCount }) {
           </button>
         )}
       </label>
-      <p className="result-count">
-        {String(projectCount).padStart(2, '0')} entries
-      </p>
     </div>
   )
 }

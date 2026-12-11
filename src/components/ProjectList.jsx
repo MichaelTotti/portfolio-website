@@ -5,8 +5,8 @@ export default function ProjectList({ projects }) {
     return (
       <div className="empty-state">
         <span aria-hidden="true">—</span>
-        <h3>No matching entries</h3>
-        <p>Try a different search term or add a new project to the index.</p>
+        <h3>No projects found</h3>
+        <p>Try another search.</p>
       </div>
     )
   }

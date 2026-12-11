@@ -13,20 +13,17 @@ export default function ProjectCard({ project, index }) {
             : undefined
         }
       >
-        <span className="project-image-index">
-          {String(index + 1).padStart(2, '0')} / {project.year}
-        </span>
-        <span className="project-image-arrow"><ArrowIcon diagonal /></span>
+        <span className="project-image-index">{String(index + 1).padStart(2, '0')}</span>
+        {project.link && (
+          <span className="project-image-arrow"><ArrowIcon diagonal /></span>
+        )}
       </div>
       <div className="project-meta">
         <div className="project-title-row">
           <h3>{project.title}</h3>
-          <span className="project-category">{project.category}</span>
+          <span className="project-category">{project.category} · {project.year}</span>
         </div>
         <p className="project-description">{project.description}</p>
-        <div className="project-tags">
-          {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
-        </div>
       </div>
     </>
   )

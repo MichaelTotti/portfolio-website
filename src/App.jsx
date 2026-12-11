@@ -43,29 +43,18 @@ export default function App() {
 
   return (
     <div className="page-shell">
-      <Header onAddProject={openProjectForm} projectCount={projects.length} />
+      <Header onAddProject={openProjectForm} />
       <main>
         <Hero />
         <section className="work-section" id="work">
           <div className="section-heading">
-            <p className="eyebrow">01 / Projects</p>
-            <p className="section-note">
-              Selected collaborations, identities, and digital objects.
-            </p>
+            <h2>Selected work</h2>
           </div>
           <div className="project-controls">
             <SearchBar
               query={query}
               onQueryChange={setQuery}
-              projectCount={filteredProjects.length}
             />
-            <button
-              className="add-inline-button"
-              onClick={openProjectForm}
-              type="button"
-            >
-              <span aria-hidden="true">+</span> Add entry
-            </button>
           </div>
           {isFormOpen && (
             <AddProjectForm

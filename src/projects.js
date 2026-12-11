@@ -3,8 +3,7 @@ const projects = [
     id: 1,
     title: 'studiolotus',
     category: 'Brand & web',
-    description:
-      'Bringing out the identity and niche e-commerce experience for a small, independent design studio.',
+    description: 'Identity and e-commerce for an independent design studio.',
     year: '2026',
     tags: ['Art direction', 'E-commerce'],
     image:
@@ -14,8 +13,7 @@ const projects = [
     id: 2,
     title: 'Goodside',
     category: 'Product design',
-    description:
-      'Making everyday wellbeing feel less like a to-do list and more like a small, sustainable ritual.',
+    description: 'A calmer approach to everyday wellbeing.',
     year: '2024',
     tags: ['Mobile app', 'Research'],
     image:
@@ -25,8 +23,7 @@ const projects = [
     id: 3,
     title: 'Open Fields',
     category: 'Brand & web',
-    description:
-      'A fresh identity and digital journal for the people bringing thoughtful food back to the table.',
+    description: 'Identity and editorial for a thoughtful food journal.',
     year: '2024',
     tags: ['Identity', 'Editorial'],
     image:
@@ -36,8 +33,7 @@ const projects = [
     id: 4,
     title: 'Forma Objects',
     category: 'Digital design',
-    description:
-      'An easygoing online showroom that lets considered, everyday objects speak for themselves.',
+    description: 'An online home for considered everyday objects.',
     year: '2023',
     tags: ['E-commerce', 'Development'],
     image:
