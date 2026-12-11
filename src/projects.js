@@ -11,33 +11,33 @@ const projects = [
   },
   {
     id: 2,
-    title: 'Goodside',
-    category: 'Product design',
-    description: 'A calmer approach to everyday wellbeing.',
+    title: 'Awelewa',
+    category: 'Brand design & web development',
+    description: 'Brand design and web development for a jewellery brand.',
     year: '2024',
-    tags: ['Mobile app', 'Research'],
+    tags: ['Jewellery', 'Web development'],
     image:
-      'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=85',
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1400&q=85',
   },
   {
     id: 3,
-    title: 'Open Fields',
-    category: 'Brand & web',
-    description: 'Identity and editorial for a thoughtful food journal.',
+    title: 'Mahalia',
+    category: 'Brand design & web development',
+    description: 'Brand design and web development for a cybersecurity company.',
     year: '2024',
-    tags: ['Identity', 'Editorial'],
+    tags: ['Cybersecurity', 'Web development'],
     image:
-      'https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85',
+      'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=85',
   },
   {
     id: 4,
-    title: 'Forma Objects',
-    category: 'Digital design',
-    description: 'An online home for considered everyday objects.',
+    title: 'Ava',
+    category: 'Design & development',
+    description: 'Design and development for Ava, an AI assistant.',
     year: '2023',
-    tags: ['E-commerce', 'Development'],
+    tags: ['AI assistant', 'Development'],
     image:
-      'https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1400&q=85',
+      'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=85',
   },
 ]
 
