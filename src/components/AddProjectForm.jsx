@@ -32,11 +32,16 @@ export default function AddProjectForm({ onAddProject, onCancel }) {
   }
 
   return (
-    <form className="add-project-form" onSubmit={handleSubmit} id="add-project-form">
+    <form
+      className="add-project-form"
+      onSubmit={handleSubmit}
+      id="add-project-form"
+      aria-labelledby="add-project-heading"
+    >
       <div className="form-heading">
         <div>
           <p className="eyebrow">Contribute to the index</p>
-          <h3>New project</h3>
+          <h3 id="add-project-heading">New project</h3>
         </div>
         <button
           className="form-close"

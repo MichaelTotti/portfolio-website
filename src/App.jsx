@@ -43,7 +43,10 @@ export default function App() {
 
   return (
     <div className="page-shell">
-      <Header onAddProject={openProjectForm} />
+      <Header
+        onAddProject={openProjectForm}
+        isAddProjectOpen={isFormOpen}
+      />
       <main>
         <Hero />
         <section className="work-section" id="work">
@@ -54,6 +57,7 @@ export default function App() {
             <SearchBar
               query={query}
               onQueryChange={setQuery}
+              resultCount={filteredProjects.length}
             />
           </div>
           {isFormOpen && (

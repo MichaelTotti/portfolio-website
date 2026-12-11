@@ -1,4 +1,4 @@
-export default function SearchBar({ query, onQueryChange }) {
+export default function SearchBar({ query, onQueryChange, resultCount }) {
   return (
     <div className="project-toolbar">
       <label className="search-field">
@@ -24,6 +24,9 @@ export default function SearchBar({ query, onQueryChange }) {
           </button>
         )}
       </label>
+      <span className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+        {resultCount} {resultCount === 1 ? 'project' : 'projects'} found
+      </span>
     </div>
   )
 }
